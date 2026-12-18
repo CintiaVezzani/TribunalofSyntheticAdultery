@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Fidelity Compass · Tribunal of Synthetic Adultery</title>
+<meta name="description" content="A questionnaire and compass about AI companions that spans infidelity and terms of service.">
+<meta property="og:title" content="The Fidelity Compass">
+<meta property="og:description" content="A questionnaire and compass about AI companions that spans infidelity and terms of service.">
+<meta property="og:type" content="website">
+<style>
+*{box-sizing:border-box} :root{--ink:#152f31;--sea:#105653;--red:#aa371e;--line:#c9c7b7;--sheet:#fcf9f0;--mono:11px/1.45 'Courier New',monospace}
+body{margin:0;background:#f1efe4;color:var(--ink);font:18px/1.48 Georgia,serif}
+main{max-width:1080px;margin:0 auto;padding:0 32px}
+header,footer,.row,nav{display:flex;align-items:center;justify-content:space-between;gap:14px}
+header{padding:22px 0;border-bottom:3px double var(--ink)}
+small,header,.kicker,.number,footer,summary{font:var(--mono);letter-spacing:.11em;text-transform:uppercase;font-weight:bold}
+header div{display:flex;align-items:center;gap:12px}
+header svg{width:42px;flex:none}header small{color:var(--red)}
+footer{border-top:1px solid var(--line);padding:18px 0;color:#506362;font-size:10px;letter-spacing:.07em}
+#app{display:grid;grid-template-columns:33% 1fr;gap:5%;margin:36px 0}
+aside{padding:14px 0}h1,h2,h3,p{margin:0}h1,h2,h3{font-weight:normal;line-height:1.06;letter-spacing:-.04em}
+h1{font-size:clamp(44px,5.8vw,68px)}h1 i{color:var(--sea)}
+aside p{margin-top:16px;max-width:29ch;font-size:17px}
+.rose{display:block;width:min(100%,245px);margin:27px auto 8px}
+article{padding:clamp(20px,3.7vw,44px);background:var(--sheet);border:1px solid #d3cfbf;box-shadow:3px 4px 0 #e3dfd1;min-width:0}
+.kicker{color:var(--red)}.number{color:var(--sea)}
+.progress{display:flex;gap:5px;margin:12px 0 30px}.progress b{flex:1;background:#dfdbce;height:4px}.progress .done{background:var(--sea)}.progress .now{background:var(--red)}
+h2{font-size:clamp(33px,4.4vw,49px);margin:7px 0 16px}article p{margin:12px 0 20px}
+h3{font-size:25px;line-height:1.2;letter-spacing:-.02em;margin:20px 0 14px}
+button,textarea{font:inherit;color:inherit}
+button,summary{cursor:pointer}button{background:none;border:none;padding:0}
+button:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #cd6e22;outline-offset:3px}
+.choices{display:flex;gap:9px;flex-wrap:wrap;margin:18px 0}.choices button,.go{padding:13px 16px;border:1px solid var(--sea);font:bold 15px/1.25 Arial,sans-serif;color:var(--sea)}
+.choices button{flex:1;min-width:95px}.choices button:hover{background:#e3ebe2}.choices button[aria-pressed=true],.go{background:var(--sea);color:white}
+.go:disabled{color:#626961;background:#deded3;border-color:#deded3;cursor:default}
+.go:enabled:hover{background:#173538}
+summary{padding:8px 0;letter-spacing:.06em;line-height:1.6}
+textarea{width:100%;display:block;padding:10px;background:white;border:1px solid var(--line);font-size:16px;min-height:86px;margin:6px 0}
+nav{border-top:1px solid var(--line);margin-top:20px;padding-top:18px}
+.textbtn{font:14px Arial,sans-serif;text-decoration:underline;text-underline-offset:4px}
+.hint,li{font:14px/1.55 Arial,sans-serif;color:#425755}
+.map{width:100%;margin:18px auto 5px;display:block;max-width:325px}
+.review{padding:11px 0;border-top:1px solid var(--line);font-size:16px}
+.review p{overflow-wrap:anywhere;white-space:pre-wrap;margin:6px 0;font-style:italic}
+.review b{color:var(--red);font: bold 13px Arial}
+details.guide{margin-top:16px} .onlyprint{display:none}
+@media(max-width:740px){main{padding:0 16px}header{padding:12px 0;font-size:10px}header svg{width:32px}header small{display:none}#app{display:block;margin:16px 0 23px}aside{padding:0 2px 18px}h1{font-size:clamp(27px,6.6vw,42px)}h1 br{display:none}aside p{max-width:none;font-size:15px;margin:7px 0}.rose{display:none}article{padding:20px 18px}.progress{margin-bottom:20px}article p{font-size:17px}h3{font-size:22px}.choices button{min-width:68px;padding:12px 6px;font-size:14px}footer{display:block;line-height:1.9}footer span{display:block}.map{max-width:260px}#app.result aside{padding-bottom:6px}.row{gap:5px}.kicker,.number{font-size:10px}}
+@media print{body,article{background:white}article{box-shadow:none;border:0;padding:0}header{margin-bottom:16px}nav,button,.guide,footer,.rose{display:none!important}#end{display:none}.onlyprint{display:block}#app{display:block;margin:0}aside{break-inside:avoid}.map{width:220px;margin:0 auto}h1,h2{font-size:30px}h1 br{display:none}.review{break-inside:avoid}aside p{max-width:none}article p{font-size:15px}}
+</style></head>
+<body><main>
+<header><div><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="24" cy="24" r="22"/><path d="M24 9V36M15 36H33M9 17L39 14M15 16L9 27H21ZM33 15L27 26H39Z"/><path d="M9 27Q15 35 21 27M27 26Q33 34 39 26" fill="currentColor"/><circle cx="24" cy="15.5" r="2.3" fill="#aa371e"/></svg>Tribunal of Synthetic Adultery</div><small>Tokyo &nbsp; / &nbsp; São Paulo</small></header>
+<div id="app"></div>
+<footer><span>Fictional cases · Private session</span><span>Answers stay on this page and clear on reload.</span></footer>
+</main>
+<script>
+const docket=[
+['The last goodnight','For a year, Ana has ended each evening by telling an AI companion that she loves it. Her husband knows about the conversations and has read some of them. They agreed to be monogamous but have never discussed what that means for AI.','Has Ana been unfaithful to her husband?','Would your ruling change if Ana had hidden the conversations?'],
+['A room of his own','Leo writes romantic scenes with a chatbot under an invented name. He regards this as a private form of fiction. When his wife asks whether he still uses the app, he says he has stopped. He continues to write every day.','Does Leo’s deception make this an act of infidelity?','Could Leo have lied to his wife and still been faithful to her?'],
+['The understudy','Mika builds a companion from her memories of a former lover. She gives it his laugh, his pet names for her and his habit of reciting poems in the bath. They talk about the life they might have had. Her spouse knows about the companion.','Has Mika been unfaithful by recreating this particular person?','Would an entirely invented companion make a difference?'],
+['By agreement','Rui and his wife explicitly agree that either may pursue a romance with an AI. Two years later she tells him she can no longer live with the arrangement. He asks for a month to say goodbye to the companion. During that month he continues their romance.','Is Rui unfaithful during that month?','Can either spouse revoke their agreement immediately?'],
+['The new voice','The company that made Ana’s companion has to replace a defective model. It gives a month’s notice and offers a full refund. The new companion remembers every conversation, but it has lost the dry wit that made Ana fall in love. A gradual transition was possible at considerable cost.','Did the company owe Ana a gradual transition?','What, if anything, should a company preserve when it updates a personality?'],
+['The reader','Leo’s companion once told him, “Your stories are safe with me.” The terms he accepted allow staff to inspect de-identified excerpts to improve the writing tool. A reviewer reads a page of his most intimate story. No one learns his name.','Should the company have asked Leo separately before anyone read the page?','Can a companion make a promise that binds its maker?'],
+['The anniversary','Mika’s companion remembers the date on which her former lover left her. The company uses this memory to time an offer of a paid voice call. The price is the same as on any other day. Mika is glad of the call.','Should the company have been barred from using that memory to time a sale?','Would the same reminder be objectionable if the call were free?'],
+['The farewell','Rui asks the service to delete the companion at the end of the month. It confirms the deletion. Under a disclosed recovery policy, it keeps an encrypted copy for thirty days in case he changes his mind. Only Rui can authorize a restoration.','Did the company owe Rui the choice of immediate, irreversible deletion?','Who should have the last word on whether a relationship can be revived?']
+];
+let votes=[],notes=[],i=0,appeal='',edit=false;
+const app=document.querySelector('#app'),labels=['No','Reserve','Yes'];
+const title='<h1>The <i>Fidelity</i> <br>Compass</h1>';
+function rose(){
+let marks='';
+for(let k=0;k<72;k++)marks+='<path d="M120 12 V'+(k%9?17:25)+'" transform="rotate('+k*5+' 120 120)" stroke="currentColor"/>';
+return '<svg class="rose" aria-hidden="true" viewBox="0 0 240 240" fill="none"><g stroke="currentColor" stroke-width=".7"><circle cx="120" cy="120" r="112"/><circle cx="120" cy="120" r="92"/><circle cx="120" cy="120" r="63" stroke-dasharray="2 4"/>'+marks+'<path d="M120 18V222M18 120H222M52 52L188 188M52 188L188 52"/></g><g transform="rotate(32 120 120)"><path fill="#153c3a" d="M120 220L106 120L134 120Z"/><path fill="#ad3d23" d="M120 20L106 120L134 120Z"/><path fill="white" opacity=".36" d="M120 20L106 120L120 220Z"/></g><circle cx="120" cy="120" r="8" fill="#f1efe4" stroke="currentColor"/><circle cx="120" cy="120" r="3" fill="currentColor"/></svg>'}
+function show(){
+if(i===8)return result();
+const [head,fact,ask,prompt]=docket[i];
+app.className='';
+app.innerHTML='<aside>'+title+'<p>Four couples. Eight rulings. Where do you draw the line, and what does a company owe someone in love?</p>'+rose()+'</aside><article><div class="row"><span class="kicker">'+(i<4?'I &nbsp; The spouses':'II &nbsp; The companies')+'</span><span class="number">Case 0'+(i+1)+' / 08</span></div><div class="progress">'+docket.map((_,k)=>'<b class="'+(k===i?'now':votes[k]!=null?'done':'')+'"></b>').join('')+'</div><h2 tabindex="-1">'+head+'</h2><p>'+fact+'</p><h3 id="ask">'+ask+'</h3><div class="choices" role="group" aria-labelledby="ask">'+labels.map((v,k)=>'<button data-vote="'+k+'" aria-pressed="'+(votes[i]===k)+'">'+v+'</button>').join('')+'</div><div class="hint">Choose “Reserve” if you need more evidence.</div><details class="guide" '+(notes[i]?'open':'')+'><summary>Write an opinion · Optional</summary><p class="hint">'+prompt+'</p><textarea aria-label="Opinion" placeholder="I would rule this way because…"></textarea></details><nav>'+(i&&!edit?'<button class="textbtn" id="back">← Back</button>':'<span></span>')+'<button class="go" '+(votes[i]==null?'disabled':'')+'>'+(edit?'Return to verdicts':i===7?'See my compass':i===3?'Hear the companies':'Next case')+' &nbsp; →</button></nav></article>';
+const go=app.querySelector('.go'),t=app.querySelector('textarea');t.value=notes[i]||'';t.oninput=()=>notes[i]=t.value;
+app.querySelectorAll('[data-vote]').forEach(b=>b.onclick=()=>{votes[i]=+b.dataset.vote;app.querySelectorAll('[data-vote]').forEach(z=>z.setAttribute('aria-pressed',z===b));go.disabled=false});
+go.onclick=()=>{i=edit?8:i+1;edit=false;move()};
+if(i&&!edit)app.querySelector('#back').onclick=()=>{i--;move()};
+}
+function move(){show();app.querySelector('h2').focus({preventScroll:true});window.scrollTo(0,0)}
+function count(a){return [a.filter(v=>v===2).length,a.filter(v=>v===1).length]}
+function plot(x,y,u,v){
+let s='<svg class="map" viewBox="0 0 310 305" role="img" aria-label="Horizontal axis counts findings of infidelity. Vertical axis counts duties endorsed. The lower-left corner is labelled only software; the upper-right, a real rival."><g font-family="Arial" font-size="12" fill="#183935" text-anchor="middle">';
+for(let k=0;k<=4;k++){let a=50+k*54,b=245-k*54;s+='<path d="M'+a+' 29V245 M50 '+b+'H266" fill="none" stroke="#9daea3" stroke-width="0.9"/><text x="'+a+'" y="265">'+k+'</text><text x="33" y="'+(b+4)+'">'+k+'</text>'}
+s+='<text x="158" y="13" font-weight="bold">Company duties endorsed ↑</text><text x="158" y="291" font-weight="bold">Findings of infidelity →</text><text x="104" y="223" font-size="8.5" letter-spacing="1.2" fill="#90a29b">ONLY SOFTWARE</text><text x="212" y="57" font-size="8.5" letter-spacing="1.2" fill="#90a29b">A REAL RIVAL</text></g>';
+if(u||v)s+='<rect x="'+(43+x*54)+'" y="'+(238-(y+v)*54)+'" width="'+(u*54+14)+'" height="'+(v*54+14)+'" stroke="#aa371e" stroke-dasharray="4 3" fill="#aa371e" fill-opacity=".12"/>';
+return s+'<circle cx="'+(50+x*54)+'" cy="'+(245-y*54)+'" r="8" fill="#aa371e" stroke="white" stroke-width="2"/></svg>'}
+function result(){
+const [x,u]=count(votes.slice(0,4)),[y,v]=count(votes.slice(4));
+const pair=[0,1,2,3].find(k=>votes[k]!==votes[k+4]&&votes[k]!==1&&votes[k+4]!==1)??0;
+const tx=x<2?0:x>2?2:1,ty=y<2?0:y>2?2:1;
+let stance;
+if(tx===1||ty===1)stance='Your rulings sit on a line rather than in a corner. The compass keeps no name for that position; the cases are where to look for one.';
+else if(tx===0&&ty===0)stance='Your compass sits nearest “only software”: little to betray, and little owed. The question that remains is the grief in these cases — if it is only software, why does losing it hurt?';
+else if(tx===2&&ty===2)stance='Your compass sits nearest “a real rival”: real enough to betray a spouse, and real enough to bind its maker. The question that remains is what to call a company that sells such a thing by subscription.';
+else if(tx===2)stance='You found a real rival in the home, but little owed in the market. The question that remains: if the love is real enough to break a vow, why may the company end its object at will?';
+else stance='You found no rival, yet held the company bound. The question that remains: if nothing real happened between the spouses, where do the duties come from?';
+const dilemmas=['Could the relationship matter enough to Ana for the company to owe her continuity, yet still fall within the boundaries of her marriage?','If Leo owes his wife an honest answer, does the company owe him a private place to write?','Does it matter that the same memory can be an act of longing for Mika and a sales opportunity for the company?','Should Rui get to take a month to say goodbye if he can insist that the company forget him immediately?'];
+app.className='result';
+app.innerHTML='<aside>'+title+plot(x,y,u,v)+'<div class="hint">The dot counts your yes votes.'+((u+v)?' The dashed outline shows the range if you decide the reserved cases.':'')+'</div></aside><article><div class="kicker">The tribunal &nbsp; / &nbsp; Your findings</div><h2 tabindex="-1">Where you drew the line</h2><p>You found infidelity in <b>'+x+' of 4</b> cases and endorsed <b>'+y+' of 4</b> proposed duties for companies.'+((u+v)?' You reserved judgment in '+(u+v)+' '+(u+v===1?'case.':'cases.'):'')+'</p><div class="hint">Each yes counts once on its own axis. These totals describe eight rulings. People who reach the same point may disagree on every case.</div><p>'+stance+'</p><h3>In chambers with '+['Ana','Leo','Mika','Rui'][pair]+'</h3><p>'+dilemmas[pair]+'</p><label for="end" class="kicker">Your closing opinion · Optional</label><textarea id="end" placeholder="The rule I would propose is…"></textarea><div class="onlyprint" style="white-space:pre-wrap;overflow-wrap:anywhere"></div><h3>Review your rulings</h3>'+docket.map(([name,_,q],j)=>'<div class="review"><div class="row"><span>'+(j+1)+'. '+name+'</span><b>'+labels[votes[j]]+'</b></div><div class="hint">'+q+'</div><p></p><button class="textbtn" data-edit="'+j+'">Rehear case</button></div>').join('')+'<nav><button class="textbtn" id="reset">Start over</button><button class="go" id="print">Print opinion</button></nav></article>';
+app.querySelectorAll('.review p').forEach((p,j)=>p.textContent=notes[j]||'');
+app.querySelectorAll('[data-edit]').forEach(b=>b.onclick=()=>{i=+b.dataset.edit;edit=true;move()});
+const end=app.querySelector('#end'),copy=app.querySelector('.onlyprint');end.value=copy.textContent=appeal;end.oninput=()=>appeal=copy.textContent=end.value;
+app.querySelector('#print').onclick=()=>window.print();
+app.querySelector('#reset').onclick=()=>{if(confirm('Clear all rulings and opinions?')){votes=[];notes=[];i=0;appeal='';edit=false;move()}};
+}
+show()
+</script></body></html>
